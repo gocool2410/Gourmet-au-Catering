@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  background: white;
+  padding: 14px 14px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+  font-style: italic;
+  letter-spacing: 5px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #000;
+  margin-left: 15px;
+}
+
+.navbar a:hover {
+  opacity: 0.6;
+}
+
+.header {
+  position: relative;
+}
+
+.header img {
+  width: 100%;
+  display: flex;
+  margin-bottom: 3%;
+}
+
+.header h1 {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: rgb(83, 82, 82);
+  font-size: 30px;
+  font-style: italic;
+  letter-spacing: 5px;
+}
+
+.section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 16px;
+}
+
+.about {
+  display: flex;
+  gap: 60px;
+}
+
+.about img {
+  width: 70%;
+  min-width: 100px;
+}
+
+.about .text {
+  width: 100%;
+  min-width: 100px;
+}
+
+.about .light {
+  color: grey;
+}
+
+.about p {
+  word-spacing: 3px;
+}
+
+.menu {
+  display: flex;
+  gap: 60px;
+}
+
+.menu img {
+  width: 65%;
+  min-width: 10px;
+  margin-top: 110px;
+  height: 530px;
+}
+
+.menu .text {
+  width: 100%;
+  word-spacing: 5px;
+  min-width: 100px;
+}
+
+.menu p {
+  color: gray;
+  letter-spacing: 3px;
+}
+.menu h2 {
+  margin-top: 50px;
+  font-style: italic;
+  font-size: larger;
+  letter-spacing: 3px;
+}
+
+.contact input {
+  width: 95%;
+  padding: 20px;
+  margin-top: 15px;
+  border-width: 1px;
+  font-size: medium;
+  border-top: #f3f0f0;
+  border-left: #f3f0f0;
+  border-right: #f3f0f0;
+}
+
+.contact button {
+  margin: 12px;
+  padding: 15px;
+}
+
+.contact button:hover {
+  opacity: 0.3;
+}
+
+.contact p,
+a {
+  padding: 10px;
+  word-spacing: 3px;
+}
+
+footer {
+  text-align: center;
+  padding: 35px;
+  background-color: #f1f6f7;
+}
